@@ -15,14 +15,13 @@ A successful run replaces `extracted_data.csv` in the current folder. Rename the
 
 ## Sample data
 
-[extracted_data.csv](extracted_data.csv) contains nine articles from May 26–27, 2026. I cleaned the original May export by removing two external promotions and correcting the dates for the Gitea and AI Chatbot articles. The sample preserves the original date format. New runs use the date text displayed on the homepage.
+[extracted_data.csv](extracted_data.csv) contains 11 cybersecurity articles published on December 26 and 28, 2026, collected from The Hacker News using Python and saved in CSV format.
 
-| Field | Example (preview shortened) |
+| Field | Example |
 | --- | --- |
-| Title | Grandoreiro Malware and BTMOB RAT Campaigns Target Windows and Android Users |
-| Link | [Read the article](https://thehackernews.com/2026/05/grandoreiro-malware-and-btmob-rat.html) |
-| Date | 27-May-26 |
-| Description | Latin America and Europe become the target of two banking trojan campaigns… |
+| Title | React2Shell Attacker Steals LiteLLM Master Key |
+| Date | Dec 28, 2026 |
+| Source | The Hacker News |
 
 ## How it works
 
